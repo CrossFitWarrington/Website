@@ -25,11 +25,11 @@ Includes one month of unlimited access once you've completed your three sessions
 <section class="prices__card">
 <h3>Memberships</h3>
 <ul>
-<li><b>CrossFit Foundation</b><strong>£72 <small>/month</small></strong><span>8 classes a month, about 2 a week. Just £9 a class.</span></li>
-<li><b>CrossFit Lite</b><strong>£86 <small>/month</small></strong><span>13 classes a month, about 3 a week. Only £6.62 a class. Just £14 more than Foundation for 5 extra classes. Save 47% vs drop-in.</span></li>
-<li><b>CrossFit Unlimited</b><strong>£99 <small>/month</small></strong><span>Up to 25 classes a month, about 6 a week. As little as £3.96 a class. Just £13 more than Lite for up to 12 extra classes. Best value: save 68% vs drop-in.</span></li>
+<li><b>CrossFit Foundation</b><strong>£72 <small>/month</small></strong><span>8 classes a month, about 2 a week. Just £9 a class, saving 28% vs drop-in.<br><em>Includes Open Gym programming: a daily 30-minute session to do before or after class in Open Gym, working on your weaknesses. Plus CrossFit Family class.</em></span></li>
+<li><b>CrossFit Lite</b><strong>£91 <small>/month</small></strong><span>13 classes a month, about 3 a week. Just £7 a class, and only £19 more than Foundation for 5 extra classes. Save 44% vs drop-in.<br><em>Includes Open Gym programming: a daily 30-minute session to do before or after class in Open Gym, working on your weaknesses. Plus CrossFit Family class.</em></span></li>
+<li><b>CrossFit Unlimited</b><strong>£104 <small>/month</small></strong><span>Up to 25 classes a month, about 6 a week. As little as £4.16 a class, and only £13 more than Lite. Best value: save 67% vs drop-in.<br><em>Includes Open Gym programming: a daily 30-minute session to do before or after class in Open Gym, working on your weaknesses. Plus CrossFit Family class.</em><br><strong>NEW: now includes Online Programming (worth £55 a month).</strong> Strength sessions of 60–90 minutes for days you train somewhere else, like a PureGym, a work gym or a hotel gym on holiday. 4 sessions a week (pull, legs, push, legs) using machines, dumbbells and barbells, each with a warm-up, strength work, supersets and a 15-minute workout. It's all in the WODBoard app, so you're never stuck wondering what to do.</span></li>
 </ul>
-<p class="prices__note">Every membership includes open gym sessions and the family class. 3 month minimum term, then rolling monthly with 30 days' notice.</p>
+<p class="prices__note">3 month minimum term, then rolling monthly with 30 days' notice.</p>
 </section>
 <section class="prices__card">
 <h3>Drop-in and training</h3>
