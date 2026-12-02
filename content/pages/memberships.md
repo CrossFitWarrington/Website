@@ -38,7 +38,7 @@ Includes one month of unlimited access once you've completed your three sessions
 <li><b>10 class pass</b><strong>£100</strong><span>Use the classes within 3 months.</span></li>
 <li><b>Personal training, 1 hour</b><strong>£45 <small>| Members: £35</small></strong><span>Add this to your membership and save!</span></li>
 <li><b>Pack of 3 personal training sessions</b><strong>£126 <small>| Members: £99</small></strong></li>
-<li><b>Group training, 1 hour</b><strong>£65</strong><span>Teams and groups, get in touch to tailor a session.</span></li>
+<li><b>Group training, 1 hour</b><strong>£60</strong><span>Teams and groups, get in touch to tailor a session.</span></li>
 </ul>
 </section>
 <section class="prices__card">
