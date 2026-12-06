@@ -41,7 +41,7 @@ If you have any questions or feel a little unsure about how to get involved, spe
 
 Three 1-hour private sessions with a coach to help you feel comfortable and confident with the basics. Perfect if you’d like a gentler introduction or a bit of extra support before classes.
 
-Includes a FREE one-month unlimited membership to get you started.
+Includes 14 days of FREE unlimited classes once you've finished, then you move onto the membership that suits you.
 
 [Book here](https://www.wodboard.com/locations/620/signup/bfa9cff5c7?purchasable=Plan-8965)
 

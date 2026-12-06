@@ -15,7 +15,7 @@ If you’ve completed our Couch to CrossFit course, you’re also very welcome t
 
 Three 1-hour private sessions with a coach to help you feel comfortable and confident with the basics. Perfect if you’d like a gentler introduction or a bit of extra support before classes.
 
-Includes one month of unlimited access once you've completed your three sessions.
+Includes 14 days of unlimited access once you've completed your three sessions, then you move onto a membership.
 
 [Book Foundations](https://www.wodboard.com/locations/620/signup/bfa9cff5c7?purchasable=Plan-8965)
 
@@ -44,7 +44,7 @@ Includes one month of unlimited access once you've completed your three sessions
 <section class="prices__card">
 <h3>Programmes</h3>
 <ul>
-<li><b>1-2-1 Foundations</b><strong>£99</strong><span>3 one-to-one sessions, then one month of unlimited access once you've completed them.</span></li>
+<li><b>1-2-1 Foundations</b><strong>£99</strong><span>3 one-to-one sessions, then 14 days of unlimited access once you've completed them, before moving onto a membership.</span></li>
 <li><b>Individualised nutrition coaching</b><strong>£150</strong><span>12 weeks.</span></li>
 <li><b>Online coaching</b><strong>£55 <small>/month</small></strong></li>
 <li><b>CrossFit Kids</b><strong>£55</strong><span>6 week block, one class a week, ages 4 and up.</span></li>
