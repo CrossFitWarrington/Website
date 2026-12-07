@@ -372,8 +372,8 @@
   .contact { display: grid; gap: .9rem; align-content: start; padding: clamp(1.2rem, 2.6vw, 2rem); background: var(--sc-surface); border: 1px solid var(--iron); box-shadow: var(--edge); }
   .contact h2 { font-size: clamp(1.5rem, 2.6vw, 2.2rem); }
   .contact label { display: grid; gap: .35rem; font: 700 .72rem/1.2 var(--font-caption); letter-spacing: .1em; text-transform: uppercase; color: var(--silver); }
-  .contact input, .contact textarea { font: 400 1rem/1.4 var(--sc-font-text); color: var(--sc-ink); background: var(--sc-canvas); border: 1px solid var(--iron); padding: .75rem .8rem; }
-  .contact input:focus, .contact textarea:focus { outline: 2px solid var(--accent); outline-offset: 0; }
+  .contact input, .contact select, .contact textarea { font: 400 1rem/1.4 var(--sc-font-text); color: var(--sc-ink); background: var(--sc-canvas); border: 1px solid var(--iron); padding: .75rem .8rem; }
+  .contact input:focus, .contact select:focus, .contact textarea:focus { outline: 2px solid var(--accent); outline-offset: 0; }
   .prose .prices__note a { color: inherit; }   /* the pale prose link colour vanishes on the light card */
   .contact--solo { max-width: 36rem; margin-top: 2.4rem; color-scheme: dark; }
   .contact .cta { border: 0; cursor: pointer; justify-self: start; margin-top: .4rem; }
