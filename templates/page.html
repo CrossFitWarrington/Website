@@ -68,6 +68,7 @@
         <label>Reason for leaving (optional) <select name="reason_for_leaving"><option value="">Choose one, or leave blank</option><option>Moving away</option><option>Cost</option><option>Not enough time</option><option>Training somewhere else</option><option>Other</option></select></label>
         <label>Anything you'd like to tell us? (optional) <textarea name="anything_to_tell_us" rows="4"></textarea></label>
         <button class="cta" type="submit">Send cancellation request</button>
+        <p class="contact__alt">If the form doesn't send, email <a href="mailto:{{site.email}}">{{site.email}}</a>.</p>
       </form>
       {{/is_cancel}}
 

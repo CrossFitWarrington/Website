@@ -376,6 +376,8 @@
   .contact input:focus, .contact select:focus, .contact textarea:focus { outline: 2px solid var(--accent); outline-offset: 0; }
   .prose .prices__note a { color: inherit; }   /* the pale prose link colour vanishes on the light card */
   .contact--solo { max-width: 36rem; margin-top: 2.4rem; color-scheme: dark; }
+  .contact__alt { margin: 0; font-size: .88rem; color: var(--silver); }
+  .contact__alt a { color: inherit; }
   .contact .cta { border: 0; cursor: pointer; justify-self: start; margin-top: .4rem; }
   @media (max-width: 860px) { .findus { grid-template-columns: 1fr; } }
   .posts { list-style: none; margin: 2.4rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr)); gap: clamp(.8rem, 1.6vw, 1.4rem); }
