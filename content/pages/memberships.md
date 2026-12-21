@@ -29,7 +29,7 @@ Includes 14 days of unlimited access once you've completed your three sessions, 
 <li><b>CrossFit Lite</b><strong>£91 <small>/month</small></strong><span>• 13 classes a month<br>• Just £7 a class (save 44% vs drop-in)<br>• Only £19 more than Foundation for 5 extra classes<br>• Daily 30-minute Open Gym programming session, before or after class, to work on your weaknesses<br>• CrossFit Family class</span></li>
 <li><b>CrossFit Unlimited</b><strong>£104 <small>/month</small></strong><span>• Up to 25 classes a month<br>• From £4.16 a class (save 67% vs drop-in)<br>• <strong>NEW:</strong> Online Programming included (worth £55 a month): 4 strength sessions a week for days you train at another gym or away<br>• Daily 30-minute Open Gym programming session, before or after class, to work on your weaknesses<br>• CrossFit Family class</span></li>
 </ul>
-<p class="prices__note">3 month minimum term, then rolling monthly with 30 days' notice.</p>
+<p class="prices__note">3 month minimum term, then rolling monthly with 30 days' notice. <a href="/cancel-your-membership">Cancel your membership</a></p>
 </section>
 <section class="prices__card">
 <h3>Drop-in and training</h3>

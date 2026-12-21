@@ -149,7 +149,7 @@ const postRules = posts.filter(p => p.old_url).flatMap(p => [...new Set([p.old_u
 const base = read('static/_redirects').split('\n');
 const at = base.findIndex(l => l.startsWith('/blog/f/*'));
 fs.writeFileSync(`${OUT}/_redirects`, [...base.slice(0, at), ...postRules, ...base.slice(at)].join('\n'));
-fs.writeFileSync(`${OUT}/sitemap.xml`, `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${[...urls].filter(u => u !== '/404' && u !== '/thank-you').map(u => `  <url><loc>${SITE}${u}</loc></url>`).join('\n')}\n</urlset>\n`);
+fs.writeFileSync(`${OUT}/sitemap.xml`, `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${[...urls].filter(u => u !== '/404' && u !== '/thank-you' && u !== '/cancellation-received').map(u => `  <url><loc>${SITE}${u}</loc></url>`).join('\n')}\n</urlset>\n`);
 fs.writeFileSync(`${OUT}/robots.txt`, `User-agent: *\nAllow: /\nDisallow: /admin/\n\nSitemap: ${SITE}/sitemap.xml\n`);
 const list = (items) => items.map(([t, u, d]) => `- [${t}](${SITE}${u})${d ? `: ${d}` : ''}`).join('\n');
 const pageList = mdFiles('content/pages').map(f => [f, matter(read(`content/pages/${f}`)).data]).filter(([f, d]) => !d.noindex && !['404.md', 'thank-you.md'].includes(f));
