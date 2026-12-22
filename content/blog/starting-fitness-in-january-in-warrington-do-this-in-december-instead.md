@@ -33,7 +33,7 @@ So here's our honest advice: if you're thinking about getting fitter in 2027, do
 ## Your January at CrossFit Warrington
 
 - **New Year Open Day, Saturday 2 January.** A free community workout, open to everyone. Come and see what we're about, no experience needed.
-- **Couch to CrossFit, starting Sunday 3 January.** Our small, friendly group for complete beginners. One class a week, 6 weeks, and the first class is free.
+- **Couch to CrossFit, starting Saturday 2 January.** Our small, friendly group for complete beginners. One class a week, 6 weeks, and the first class is free.
 - **January Nutrition Reset, starting Monday 4 January.** 8 weeks of real-food coaching with meal plans, weekly check-ins and a group to keep you on track. £99, only 10 spaces.
 - **Foundations, any time.** 3 x 1-2-1 sessions with a coach, then 14 days of unlimited classes, all for £99, before moving onto a membership. Perfect if you want to train more than once a week.
 
@@ -43,6 +43,6 @@ There's never a perfect moment to start. But there is a smart one, and it's befo
 
 Whether you've never set foot in a gym or you're coming back after a break, every workout at CrossFit Warrington is scaled to you. Message us on Instagram or Facebook with **"START"**, or book your free class below, and we'll help you plan your first steps.
 
-[Book your free class](https://www.wodboard.com/locations/620/trials/bfa9cff5c7)
+[Book your trial class](https://www.wodboard.com/locations/620/trials/bfa9cff5c7)
 
 See you in 2027.

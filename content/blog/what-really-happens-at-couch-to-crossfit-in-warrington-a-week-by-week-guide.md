@@ -55,7 +55,7 @@ Big classes can feel intimidating when you're new. Couch to CrossFit keeps numbe
 
 ## How to join
 
-Couch to CrossFit runs on **Sundays at 9am** at CrossFit Warrington, 14 Greys Court, Kingsland Grange, WA1 4SH. Blocks run for six weeks (a free taster class plus five weeks), and the next block starts in the new year.
+Couch to CrossFit runs on **Saturdays at 9:30am** at CrossFit Warrington, 14 Greys Court, Kingsland Grange, WA1 4SH. Blocks run for six weeks (a free taster class plus five weeks), and the next block starts in the new year.
 
 **Want a spot?** Send us a message with the word **"COUCH"** on Instagram or Facebook, or get in touch through the website, and we'll save you a place in the free first class.
 

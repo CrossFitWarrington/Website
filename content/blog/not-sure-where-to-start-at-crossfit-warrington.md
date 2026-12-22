@@ -19,9 +19,9 @@ There’s loads of useful information available, but you might still be wonderin
 
 The good news is, it’s simple.
 
-## Option 1: Book a Free Trial
+## Option 1: Book a Trial Class
 
-Come down and experience CrossFit Warrington for yourself. Meet the coaches, see the facility, get a feel for the atmosphere, and discover what makes our community so special.
+It’s £10, and you get it back when you join. Come down and experience CrossFit Warrington for yourself. Meet the coaches, see the facility, get a feel for the atmosphere, and discover what makes our community so special.
 
 ## Option 2: Drop Us a DM
 
@@ -93,6 +93,6 @@ Founder Sian Edwards explains:
 
 The hardest part is getting started.
 
-So whether you book a free trial or send us a DM, we’d love to help you take that first step.
+So whether you book a trial class or send us a DM, we’d love to help you take that first step.
 
 Your future training partners are waiting to meet you.

@@ -26,13 +26,13 @@ Your coach sorts all of this with you before the clock starts, so you never have
 
 ## Brand new? Start here.
 
-If you've never set foot in a gym, our **Couch to CrossFit** course is a six-week, beginner-only group on Sunday mornings at 9am. It's friendly and unhurried, and nobody is expected to know anything. The next course starts on Sunday 3 January.
+If you've never set foot in a gym, our **Couch to CrossFit** course is a six-week, beginner-only group on Saturday mornings at 9:30am. It's friendly and unhurried, and nobody is expected to know anything. The next course starts on Sunday 3 January.
 
 If you'd rather jump straight into classes, there are sessions from our 05:30 Dawn Patrol right through to the 19:00 Evening Finisher, and every one of them is coached and scaled.
 
-## Your first class is free
+## Try a class for £10
 
-Pick any class, any level. Booking takes a minute. Bring trainers and a water bottle, and arrive ten minutes early so we can say hello.
+You get it back when you join. Pick any class, any level. Booking takes a minute. Bring trainers and a water bottle, and arrive ten minutes early so we can say hello.
 
 https://www.wodboard.com/locations/620/signup/bfa9cff5c7?code=a8b9e7fca9ab6d54&purchasable=Pass-6047
 

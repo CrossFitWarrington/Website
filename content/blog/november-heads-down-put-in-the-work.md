@@ -31,4 +31,4 @@ That's the best bit about training here. When your head says stop, there's a coa
 
 So this month: heads down, put in the work, and see what you're capable of.
 
-*New to CrossFit? Your first class is free. Message us to book in.*
+*New to CrossFit? Try a class for £10, refunded when you join. Message us to book in.*
