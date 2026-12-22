@@ -33,7 +33,7 @@ Jump Right In at CrossFit Warrington
 
 Already have CrossFit experience?
 
-Book in for a trial class (£10, refunded when you join)
+Book in for a free class (£10 deposit, back when you turn up)
 
 [Trial class](https://www.wodboard.com/locations/620/trials/bfa9cff5c7)
 

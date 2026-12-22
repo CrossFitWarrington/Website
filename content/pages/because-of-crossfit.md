@@ -35,7 +35,7 @@ Whether you want to run a 5k without losing your breath, build lean muscle, reco
 
 Ready to write your own "Because of CrossFit, I Can" story?
 
-[Book your trial class (£10, refunded when you join)](https://www.wodboard.com/locations/620/trials/bfa9cff5c7)
+[Book your free class (£10 deposit, back when you turn up)](https://www.wodboard.com/locations/620/trials/bfa9cff5c7)
 
 ![Nick, an adaptive member, taking a drink between exercises](/assets/pages/because-of-crossfit-1.jpg)
 
