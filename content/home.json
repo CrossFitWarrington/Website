@@ -1,6 +1,6 @@
 {
   "seo_title": "Warrington's Only Official CrossFit Gym | CrossFit Warrington",
-  "seo_description": "Warrington's only official CrossFit affiliate, based in Woolston. Coaching for every age and ability. Your first class is free.",
+  "seo_description": "Warrington's only official CrossFit affiliate, based in Woolston. Coaching for every age and ability. Try a class for £10, refunded when you join.",
   "hero": {
     "kicker": "CrossFit Warrington",
     "heading": "Find your pace, your people, and a workout that adapts to you.",
@@ -483,12 +483,12 @@
       },
       {
         "time": "09:00",
-        "text": "Couch to CrossFit. Six-week courses, Sundays throughout the year.",
+        "text": "Couch to CrossFit. Six-week courses, Saturdays throughout the year.",
         "link": "https://wa.me/447853784258?text=Hi%2C%20I%27d%20like%20to%20chat%20about%20Couch%20to%20CrossFit."
       }
     ],
-    "button": "Book your free trial class",
-    "button_note": "Pick any class. Takes a minute.",
+    "button": "Book your trial class",
+    "button_note": "£10, refunded when you join. Pick any class.",
     "photos": [
       {
         "image": "/assets/r10-couch.jpg",
@@ -544,10 +544,10 @@
   "close": {
     "photo": "/assets/r6-26.jpg",
     "wide": "/assets/r9-wide-2.jpg",
-    "heading": "Your first class is free.",
+    "heading": "Try a class for £10.",
     "line": "See you at the gym.",
-    "button": "Book my free class",
-    "button_note": "Takes a minute. Pick any class from 05:30.",
+    "button": "Book my trial class",
+    "button_note": "£10, refunded when you join. Pick any class from 05:30.",
     "second": "Not ready for a class? Message us for a chat. No sales talk."
   }
 }
