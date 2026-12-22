@@ -27,7 +27,7 @@ To ensure you feel safe, confident, and ready for our regular classes, all newco
 Choose Your Option:
 
 - Fast-Track 1-2-1: A flexible, personalised foundations course scheduled entirely around your days and times.
-- Couch to CrossFit: A supportive monthly group course designed to build your skills alongside fellow beginners (Sunday's 9:00am)
+- Couch to CrossFit: A supportive monthly group course designed to build your skills alongside fellow beginners (Saturdays 9:30am)
 
 Not Sure Which Option is Right for You?
 
