@@ -55,11 +55,11 @@ We'll message you to see how you got on, and talk through what would suit you ne
 - **Couch to CrossFit:** six weeks for complete beginners, with everyone starting together. The next one starts on Saturday 2 January at 9:30am and costs £55.
 - **Foundations:** three 1-2-1 sessions with a coach for £99, so you can learn the movements at your own pace.
 
-## Book your trial
+## Book your free class
 
-A trial class is £10, and you get it back if you join. Our normal timetable is back from Monday 4 January, with classes from early morning to evening.
+Your first class is free. We take a £10 deposit when you book, and you get it back when you turn up. Our normal timetable is back from Monday 4 January, with classes from early morning to evening.
 
-[Book your trial class](https://www.wodboard.com/locations/620/trials/bfa9cff5c7)
+[Book your free class](https://www.wodboard.com/locations/620/trials/bfa9cff5c7)
 
 Not ready to book? [Send us a message on WhatsApp](https://wa.me/447853784258) and ask us anything.
 

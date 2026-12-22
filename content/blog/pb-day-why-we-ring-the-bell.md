@@ -47,8 +47,8 @@ That's what a PB day looks like here. Pushing hard, working hard, cheering each 
 
 If you've been wondering whether it's for you, the answer is probably yes. You don't need to be fit to start. You just need to come through the door, and we'll take care of the rest.
 
-**Try a class for £10, refunded when you join.** Book below, or message us "START" on Instagram or Facebook and we'll help you get started.
+**Your first class is free** (£10 deposit, back when you turn up). Book below, or message us "START" on Instagram or Facebook and we'll help you get started.
 
-[Book your trial class](https://www.wodboard.com/locations/620/trials/bfa9cff5c7)
+[Book your free class](https://www.wodboard.com/locations/620/trials/bfa9cff5c7)
 
 Who knows? The next bell we hear might be yours. 🔔

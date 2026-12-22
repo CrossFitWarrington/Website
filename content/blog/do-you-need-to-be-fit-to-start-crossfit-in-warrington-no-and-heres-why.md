@@ -30,9 +30,9 @@ If you've never set foot in a gym, our **Couch to CrossFit** course is a six-wee
 
 If you'd rather jump straight into classes, there are sessions from our 05:30 Dawn Patrol right through to the 19:00 Evening Finisher, and every one of them is coached and scaled.
 
-## Try a class for £10
+## Your first class is free
 
-You get it back when you join. Pick any class, any level. Booking takes a minute. Bring trainers and a water bottle, and arrive ten minutes early so we can say hello.
+We take a £10 deposit when you book, and you get it back when you turn up. Pick any class, any level. Booking takes a minute. Bring trainers and a water bottle, and arrive ten minutes early so we can say hello.
 
 https://www.wodboard.com/locations/620/signup/bfa9cff5c7?code=a8b9e7fca9ab6d54&purchasable=Pass-6047
 

@@ -38,4 +38,4 @@ Training percentages only work if your numbers are right. Testing reps at a heav
 
 That's what coached strength training looks like at CrossFit Warrington: every member's numbers logged, tracked and adjusted, in a supportive group class.
 
-**Want to find out what your numbers say?** Book a trial class (£10, refunded when you join), or DM us "START" on Instagram or Facebook.
+**Want to find out what your numbers say?** Book a free class (£10 deposit, back when you turn up), or DM us "START" on Instagram or Facebook.

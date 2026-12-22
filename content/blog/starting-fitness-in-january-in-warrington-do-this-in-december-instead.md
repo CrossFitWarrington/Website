@@ -43,6 +43,6 @@ There's never a perfect moment to start. But there is a smart one, and it's befo
 
 Whether you've never set foot in a gym or you're coming back after a break, every workout at CrossFit Warrington is scaled to you. Message us on Instagram or Facebook with **"START"**, or book your free class below, and we'll help you plan your first steps.
 
-[Book your trial class](https://www.wodboard.com/locations/620/trials/bfa9cff5c7)
+[Book your free class](https://www.wodboard.com/locations/620/trials/bfa9cff5c7)
 
 See you in 2027.
