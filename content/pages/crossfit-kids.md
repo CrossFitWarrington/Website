@@ -5,7 +5,14 @@ kicker: CrossFit Kids
 heading: CrossFit Kids & Juniors
 photo: /assets/r6-14.jpg
 photo_description: Children high-fiving a coach at a CrossFit Kids class
+close:
+  heading: Join the next Kids block.
+  button: Ask about a place
+  note: Sundays at 8:30am. £55 for the 6-week block.
+  url: "https://wa.me/447853784258?text=Hi%2C%20I%27d%20like%20to%20chat%20about%20Kids%20classes%20and%20dates."
 ---
+
+**Sundays at 8:30am. £55 for the 6-week block.** Next block starts Sunday 3rd January 2027.
 
 [Register your interest](mailto:hello@crossfitwarrington.com?subject=CrossFit%20Kids)
 

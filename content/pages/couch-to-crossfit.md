@@ -5,7 +5,15 @@ kicker: Classes
 heading: Couch to CrossFit Beginners Course
 photo: /assets/r6-03.jpg
 photo_description: A Couch to CrossFit group celebrating together at the end of a session
+close:
+  free: true
+  heading: Your first class is free.
+  button: Book my free class
+  note: Saturdays, 9:30 to 10:30am. Message us and we'll book you in.
+  url: "https://wa.me/447853784258?text=Hi%2C%20I%27d%20like%20to%20chat%20about%20Couch%20to%20CrossFit."
 ---
+
+**Your first class is free.** Saturdays, 9:30 to 10:30am. Next course starts Saturday 2nd January 2027. £55.
 
 [Next steps](mailto:hello@crossfitwarrington.com?subject=Couch%20to%20CrossFit%C2%AE)
 
