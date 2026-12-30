@@ -1,8 +1,15 @@
 <section class="act hub pageclose" id="join" data-sc-act="flow">
   <div class="wrap" data-sc-in>
+    {{^page.close}}
     <h2 class="big">Your first class is free.*</h2>
     <p>See you at the gym.</p>
     <a class="cta" href="{{site.free_class_url}}">Book my free class<small>*£10 deposit, back when you turn up. Pick any class from 05:30.</small></a>
+    {{/page.close}}
+    {{#page.close}}
+    <h2 class="big">{{page.close.heading}}</h2>
+    <p>See you at the gym.</p>
+    <a class="cta" href="{{page.close.url}}">{{page.close.button}}<small>{{page.close.note}}</small></a>
+    {{/page.close}}
     <a class="second" href="{{whatsapp_url}}">Not ready for a class? Message us for a chat. No sales talk.</a>
     {{> foot}}
   </div>
