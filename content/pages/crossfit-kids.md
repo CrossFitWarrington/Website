@@ -38,7 +38,7 @@ CrossFit Warrington Kids classes are ideal for children aged 4 and above who wan
 
 ![A young boy running with a big smile in the gym](/assets/pages/crossfit-kids-3.jpg)
 
-Our CrossFit Warrington Kids programme in Woolston runs in 6-week blocks, blending structured sessions with fun, fitness, and skill-building. Classes are 45 minutes long and held in small groups for focused coaching and safe, age-appropriate workouts.
+Our CrossFit Warrington Kids programme in Woolston runs in 6-week blocks, blending structured sessions with fun, fitness, and skill-building. Classes are held in small groups for focused coaching and safe, age-appropriate workouts.
 
 ✅ Based in Woolston\
 ✅ Great for families and young athletes\
